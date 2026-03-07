@@ -1,0 +1,415 @@
+{
+  "favorites": [
+    {
+      "stack": "item:gtceu:vacuum_freezer",
+      "recipe": "gtceu:vacuum_freezer"
+    },
+    {
+      "stack": "item:sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+      "recipe": "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+    },
+    {
+      "stack": "item:ae2:drive",
+      "recipe": "kubejs:ae2/storage_drive"
+    },
+    {
+      "stack": {
+        "type": "item",
+        "id": "gtceu:stainless_steel_dust",
+        "amount": 9
+      },
+      "recipe": "gtceu:mixer/stainless_steel_from_elements"
+    },
+    {
+      "stack": "item:ae2:interface",
+      "recipe": "kubejs:ae2/interface"
+    },
+    {
+      "stack": "item:gtceu:pyrolyse_oven",
+      "recipe": "gtceu:pyrolyse_oven"
+    },
+    {
+      "stack": "item:gtceu:distillation_tower",
+      "recipe": "gtceu:distillation_tower"
+    },
+    {
+      "stack": "item:ae2:pattern_provider",
+      "recipe": "kubejs:ae2/pattern_provider"
+    },
+    {
+      "stack": {
+        "type": "item",
+        "id": "gtceu:smd_diode",
+        "amount": 32
+      },
+      "recipe": "gtceu:assembler/smd_diode"
+    },
+    {
+      "stack": {
+        "type": "fluid",
+        "id": "gtceu:methane",
+        "amount": 600
+      },
+      "recipe": "gtceu:distillation_tower/distill_fermented_biomass"
+    },
+    {
+      "stack": "item:minecraft:birch_sign"
+    },
+    {
+      "stack": "item:functionalstorage:spruce_1"
+    }
+  ],
+  "lookup_history": [
+    "fluid:gtceu:nitrogen_dioxide",
+    "fluid:gtceu:nitric_acid",
+    "fluid:gtceu:nitration_mixture",
+    "fluid:gtceu:distilled_water",
+    {
+      "type": "fluid",
+      "id": "gtceu:nitrobenzene",
+      "amount": 0
+    },
+    {
+      "type": "item",
+      "id": "gtceu:crushed_granitic_mineral_sand_ore",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "gtceu:raw_granitic_mineral_sand",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "gtceu:raw_goethite",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "gtceu:endstone_dust",
+      "amount": 64
+    },
+    "item:functionalstorage:treated_1",
+    "item:functionalstorage:rubber_1",
+    "item:minecraft:birch_sign",
+    "item:minecraft:birch_slab",
+    "item:gtceu:hv_gas_turbine",
+    "fluid:gtceu:high_octane_gasoline",
+    "item:gtceu:hv_combustion",
+    "item:minecraft:spruce_sign",
+    "item:gtceu:pyrolyse_oven",
+    {
+      "type": "fluid",
+      "id": "gtceu:fermented_biomass",
+      "amount": 0
+    },
+    "item:gtceu:distillation_tower",
+    {
+      "type": "item",
+      "id": "gtceu:clean_machine_casing",
+      "amount": 20
+    },
+    "item:gtceu:hv_machine_hull",
+    "item:gtceu:antimony_dust",
+    "item:gtceu:micro_processor_computer",
+    {
+      "type": "item",
+      "id": "gtceu:crushed_platinum_ore",
+      "amount": 2
+    },
+    "item:gtceu:raw_platinum",
+    "item:gtceu:steel_scythe{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{AoEColumn:2,AoELayer:2,AoERow:2,MaxAoEColumn:2,MaxAoELayer:2,MaxAoERow:2},GT.Tool:{AttackDamage:8.0f,AttackSpeed:-3.0f,DefaultEnchantments:[],HarvestLevel:3,MaxDamage:1535,ToolSpeed:9.0f},HideFlags:2}",
+    "item:gtceu:wheat_dust",
+    "item:minecraft:sugar",
+    {
+      "type": "item",
+      "id": "minecraft:blaze_powder",
+      "amount": 2
+    },
+    "item:minecraft:blaze_rod",
+    {
+      "type": "fluid",
+      "id": "gtceu:blaze",
+      "amount": 144
+    },
+    "item:minecraft:ender_eye",
+    "item:enderio:cake_base",
+    "item:telepastries:end_cake",
+    {
+      "type": "item",
+      "id": "gtceu:fine_platinum_wire",
+      "amount": 8
+    },
+    {
+      "type": "item",
+      "id": "gtceu:smd_diode",
+      "amount": 32
+    },
+    "item:gtceu:mv_electric_pump",
+    "item:ae2:interface",
+    "item:gtceu:mv_steam_turbine",
+    "item:gtceu:frostproof_machine_casing",
+    "item:gtceu:mv_energy_input_hatch",
+    {
+      "type": "item",
+      "id": "gtceu:hot_black_steel_ingot",
+      "amount": 3
+    },
+    "item:gtceu:vacuum_freezer",
+    "item:gtceu:wood_crate",
+    "item:gtceu:lv_machine_hull",
+    "item:gtceu:lv_machine_casing",
+    "item:gtceu:lv_output_bus",
+    {
+      "type": "item",
+      "id": "minecraft:coal",
+      "amount": 64
+    },
+    "item:gtceu:coke_gem",
+    "item:gtceu:black_bronze_dust",
+    "item:gtceu:void_gem",
+    "item:gtceu:black_steel_dust",
+    "item:gtceu:black_steel_ingot",
+    "item:gtceu:black_steel_plate",
+    "item:gtceu:platinum_ingot",
+    "item:ae2:fluix_crystal",
+    "item:ae2:pattern_provider",
+    "item:gtceu:mv_robot_arm",
+    {
+      "type": "fluid",
+      "id": "gtceu:soldering_alloy",
+      "amount": 0
+    },
+    "item:ae2:formation_core",
+    "item:ae2:annihilation_core",
+    "item:gtceu:mv_electric_piston",
+    "item:gtceu:soldering_alloy_dust",
+    "#item:gtceu:circuits/ev",
+    "item:gtceu:hv_electric_motor",
+    "item:gtceu:stainless_steel_normal_fluid_pipe",
+    "item:gtceu:stainless_steel_frame",
+    {
+      "type": "item",
+      "id": "gtceu:purified_emerald_ore",
+      "amount": 55
+    },
+    "item:gtceu:pure_emerald_dust",
+    {
+      "type": "item",
+      "id": "gtceu:stainless_steel_dust",
+      "amount": 9
+    },
+    "item:gtceu:magnetite_dust",
+    "item:gtceu:crushed_magnetite_ore",
+    "item:gtceu:maintenance_hatch",
+    "item:gtceu:mv_conveyor_module",
+    "item:gtceu:silicon_dioxide_dust",
+    {
+      "type": "item",
+      "id": "gtceu:red_garnet_dust",
+      "amount": 12
+    },
+    "item:functionalstorage:spruce_1",
+    "item:ae2:cell_component_1k",
+    "item:ae2:item_cell_housing",
+    "item:ae2:item_storage_cell_1k",
+    "item:gtceu:long_aluminium_rod",
+    "item:gtceu:aluminium_crate",
+    "item:ae2:chest",
+    "item:gtceu:mv_sensor",
+    "item:gtceu:mv_emitter",
+    "item:ae2:drive",
+    {
+      "type": "item",
+      "id": "gtceu:purified_ruby_ore",
+      "amount": 61
+    },
+    {
+      "type": "item",
+      "id": "gtceu:refined_ruby_ore",
+      "amount": 64
+    },
+    "item:gtceu:lithium_dust",
+    {
+      "type": "item",
+      "id": "gtceu:pyrolusite_dust",
+      "amount": 54
+    },
+    "item:gtceu:manganese_dust",
+    {
+      "type": "item",
+      "id": "gtceu:impure_pyrolusite_dust",
+      "amount": 64
+    },
+    "item:sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+    {
+      "type": "item",
+      "id": "gtceu:crushed_pyrolusite_ore",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "gtceu:pure_ruby_dust",
+      "amount": 3
+    },
+    {
+      "type": "item",
+      "id": "gtceu:crushed_ruby_ore",
+      "amount": 32
+    },
+    {
+      "type": "item",
+      "id": "gtceu:crushed_chalcopyrite_ore",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "gtceu:crushed_iron_ore",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "gtceu:raw_ruby",
+      "amount": 64
+    },
+    "item:torchmaster:feral_flare_lantern",
+    "item:gtceu:stainless_steel_ingot",
+    "item:gtceu:hv_electric_pump",
+    {
+      "type": "item",
+      "id": "gtceu:micro_processor_assembly",
+      "amount": 2
+    },
+    "item:gtceu:aluminium_frame",
+    "item:gtceu:steel_normal_fluid_pipe",
+    "item:gtceu:mv_electric_motor",
+    "item:gtceu:mv_machine_casing",
+    "item:gtceu:mv_voltage_coil",
+    "item:gtceu:mv_diode",
+    "item:gtceu:mv_machine_hull",
+    "item:ae2:fluix_block",
+    "item:gtceu:fluix_plate",
+    "item:ae2:energy_acceptor",
+    "item:ae2:controller",
+    "item:gtceu:copper_quadruple_wire",
+    "item:gtceu:copper_quadruple_cable"
+  ],
+  "craft_history": [
+    "functionalstorage:spruce_1",
+    "gtceu:shaped/birch_sign_steel",
+    "gtceu:shaped/birch_slab_saw",
+    "gtceu:shaped/spruce_sign_steel",
+    "gtceu:shaped/distillation_tower",
+    "gtceu:shaped/hv_machine_hull",
+    "gtceu:circuit_assembler/workstation_ev_soldering_alloy",
+    "minecraft:kjs/telepastries_end_cake",
+    "minecraft:kjs/enderio_cake_base",
+    "gtceu:shapeless/wheat_to_dust",
+    "gtceu:shaped/scythe_steel",
+    "gtceu:shaped/sugar",
+    "gtceu:shaped/electric_pump_mv_rubber",
+    "gtceu:shaped/medium_steel_pipe",
+    "gtceu:shaped/electric_motor_mv",
+    "kubejs:ae2/interface",
+    "gtceu:shaped/mv_machine_hull",
+    "gtceu:shaped/casing_mv",
+    "ae2:materials/annihilationcore",
+    "ae2:materials/formationcore",
+    "gtceu:shaped/steam_turbine_mv",
+    "gtceu:shaped/casing_aluminium_frostproof",
+    "gtceu:shaped/frame_aluminium",
+    "gtceu:shaped/energy_hatch_mv",
+    "gtceu:shaped/wooden_crate",
+    "gtceu:shaped/lv_machine_hull",
+    "gtceu:shaped/casing_lv",
+    "kubejs:ae2/pattern_provider",
+    "gtceu:shaped/robot_arm_mv",
+    "gtceu:shaped/electric_piston_mv",
+    "gtceu:extractor/extract_soldering_alloy_dust",
+    "gtceu:mixer/soldering_alloy",
+    "gtceu:shaped/electric_pump_hv_rubber",
+    "gtceu:shaped/medium_stainless_steel_pipe",
+    "gtceu:shaped/electric_motor_hv",
+    "gtceu:shaped/casing_stainless_clean",
+    "gtceu:shaped/frame_stainless_steel",
+    "gtceu:shaped/large_stainless_steel_pipe",
+    "gtceu:shaped/maintenance_hatch",
+    "gtceu:shaped/vacuum_freezer",
+    "ae2:network/cells/item_storage_cell_1k_storage",
+    "kubejs:ae2/item_cell_housing",
+    "kubejs:ae2/storage_component_1k_1",
+    "kubejs:ae2/storage_drive",
+    "gtceu:shaped/emitter_mv",
+    "gtceu:shaped/sensor_mv",
+    "kubejs:ae2/chest",
+    "gtceu:shaped/aluminium_crate",
+    "gtceu:shaped/stick_long_stick_aluminium",
+    "sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+    "torchmaster:feral_flare_lantern",
+    "gtceu:circuit_assembler/processor_assembly_hv_soldering_alloy",
+    "gtceu:shapeless/energetic_alloy_wire_wire_gt_quadruple_splitting",
+    "gtceu:shapeless/energetic_alloy_wire_wire_gt_double_splitting",
+    "gtceu:shaped/mv_diode",
+    "kubejs:ae2/controller",
+    "kubejs:ae2/energy_acceptor",
+    "ae2:decorative/fluix_block",
+    "gtceu:shapeless/copper_wire_wire_gt_single_quadrupling"
+  ],
+  "recipe_defaults": {
+    "added": [
+      "gtceu:shaped/electric_pump_hv_rubber",
+      "gtceu:shaped/casing_stainless_clean",
+      "gtceu:shaped/electric_piston_mv",
+      "gtceu:shapeless/copper_wire_wire_gt_single_quadrupling",
+      "gtceu:electric_blast_furnace/blast_black_steel_gas",
+      "gtceu:chemical_reactor/blaze_powder",
+      "ae2:decorative/fluix_block",
+      "gtceu:assembler/voltage_coil_mv",
+      "gtceu:assembler/item_export_bus_lv_glue",
+      "gtceu:chemical_bath/eye_of_ender",
+      "gtceu:shaped/distillation_tower",
+      "gtceu:shaped/mv_machine_hull",
+      "gtceu:circuit_assembler/workstation_ev_soldering_alloy",
+      "gtceu:shaped/aluminium_crate",
+      "gtceu:shaped/lv_machine_hull",
+      "gtceu:assembler/conveyor_module_mv_rubber",
+      "kubejs:mixer/black_steel_dust_coke_gem",
+      "minecraft:kjs/enderio_cake_base",
+      "ae2:materials/formationcore",
+      "gtceu:assembler/cover_copper_wire_gt_quadruple_rubber",
+      "gtceu:shaped/robot_arm_mv",
+      "gtceu:cutter/cut_fluix_block_to_plate",
+      "gtceu:shaped/casing_mv",
+      "gtceu:shaped/electric_motor_hv",
+      "gtceu:vacuum_freezer/cool_hot_black_steel_ingot",
+      "gtceu:shapeless/wheat_to_dust",
+      "gtceu:mixer/stainless_steel_from_elements",
+      "ae2:materials/annihilationcore",
+      "gtceu:shaped/sugar",
+      "kubejs:ae2/item_cell_housing",
+      "gtceu:shaped/frame_stainless_steel",
+      "gtceu:mixer/black_bronze",
+      "gtceu:extractor/extract_blaze_powder",
+      "kubejs:ae2/chest",
+      "gtceu:shaped/electric_motor_mv",
+      "gtceu:shaped/casing_lv",
+      "gtceu:shaped/casing_aluminium_frostproof",
+      "kubejs:ae2/storage_component_1k_1",
+      "gtceu:shaped/medium_steel_pipe",
+      "gtceu:bender/bend_black_steel_to_plate",
+      "kubejs:ae2/energy_acceptor",
+      "gtceu:shaped/vacuum_freezer",
+      "gtceu:shaped/frame_aluminium",
+      "gtceu:shaped/stick_long_stick_aluminium",
+      "gtceu:shaped/medium_stainless_steel_pipe"
+    ],
+    "tags": {
+      "#item:gtceu:circuits/ev": "item:gtceu:micro_processor_computer"
+    },
+    "resolutions": {},
+    "disabled": [
+      "minecraft:blaze_powder"
+    ]
+  },
+  "hidden_stacks": []
+}
